@@ -18,19 +18,15 @@
 <body>
 <main class="app">
 <header class="top">
-  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v42</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
+  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v39</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
   <label class="upload">Valuación diaria<input id="valuationFile" type="file" accept=".xlsx,.xls" hidden></label>
 </header>
 
 <section class="current">
-  <div><span>Valuación</span><b id="valuationName">Sin Excel cargado</b></div>
-  <div><span>Operación CDMX</span><b id="operationDate">—</b></div>
-  <div class="r"><span>Banxico · UDI</span><b id="banxicoDate">—</b></div>
+  <div><span>Valuación</span><b id="valuationName">Resumen 28/09/2026</b></div>
+  <div class="r"><span>Banxico</span><b id="banxicoDate">—</b></div>
 </section>
 
-<p id="valuationNotice" class="error" hidden></p>
-<p id="banxicoNotice" class="error" hidden></p>
-<button type="button" id="downloadValuation" class="upload" hidden>Descargar último Excel</button>
 <nav class="tabs">
   <button class="tab active" data-tab="bonos">BONOS</button>
   <button class="tab" data-tab="cetes">CETES</button>
@@ -42,9 +38,9 @@
     <label>BONO</label>
     <select id="bondInput" class="instrumentSelect"></select><div style="margin-top:10px"><span style="color:#7f8998;font-size:11px">NIVEL USADO EN CÁLCULO</span><strong id="bondLevelUsed" style="display:block;font-size:20px;margin-top:4px">—</strong></div>
     <div class="facts">
-      <div><span>Préstamo actual</span><strong id="currentLoan">—</strong></div>
+      <div><span>Préstamo actual</span><strong id="currentLoan">0.09960</strong></div>
       <div><span>Fondeo actual</span><div class="suffix compact"><input id="currentFundingInput" inputmode="decimal" value="6.54"><i>%</i></div></div>
-      <div><span>Cierre</span><div class="suffix compact"><input id="currentYieldInput" inputmode="decimal" value="" disabled aria-label="Cierre BONO editable"><i>✎</i></div></div>
+      <div><span>Cierre</span><div class="suffix compact"><input id="currentYieldInput" inputmode="decimal" value="10.12" aria-label="Cierre BONO editable"><i>✎</i></div></div>
     </div>
   </section>
 
@@ -53,7 +49,7 @@
     <div class="calc">
       <div><label>FONDEO</label><div class="suffix"><input id="fundingInput" inputmode="decimal" value="6.30"><i>%</i></div></div>
       <div class="arrow">→</div>
-      <div class="answer"><span>Préstamo equivalente</span><strong id="loanResult">—</strong></div>
+      <div class="answer"><span>Préstamo equivalente</span><strong id="loanResult">0.10680</strong></div>
     </div>
   </section>
 
@@ -62,7 +58,7 @@
     <div class="calc">
       <div><label>PRÉSTAMO</label><input id="loanInput" inputmode="decimal" value="0.10680"></div>
       <div class="arrow">→</div>
-      <div class="answer"><span>Fondeo equivalente</span><strong id="fundingResult">—</strong><small id="bondInverseLevel" style="display:block;margin-top:5px;color:#7f8998;font-size:10px">—</small></div>
+      <div class="answer"><span>Fondeo equivalente</span><strong id="fundingResult">6.30%</strong><small id="bondInverseLevel" style="display:block;margin-top:5px;color:#7f8998;font-size:10px">Valuación usada: —</small></div>
     </div>
   </section>
 
@@ -77,9 +73,9 @@
     <label>EMISIÓN CETE</label>
     <select id="ceteInput" class="instrumentSelect"></select><div style="margin-top:10px"><span style="color:#7f8998;font-size:11px">NIVEL USADO EN CÁLCULO</span><strong id="ceteLevelUsed" style="display:block;font-size:20px;margin-top:4px">—</strong></div>
     <div class="facts">
-      <div><span>Cierre</span><div class="suffix compact"><input id="ceteCloseInput" inputmode="decimal" value="" disabled aria-label="Cierre CETES editable"><i>✎</i></div></div>
-      <div><span>Plazo</span><strong id="ceteDays">—</strong></div>
-      <div><span>Ventana 4%</span><strong id="ceteWindow">—</strong></div>
+      <div><span>Cierre</span><div class="suffix compact"><input id="ceteCloseInput" inputmode="decimal" value="6.54" aria-label="Cierre CETES editable"><i>✎</i></div></div>
+      <div><span>Plazo</span><strong id="ceteDays">10 días</strong></div>
+      <div><span>Ventana 4%</span><strong id="ceteWindow">$918.0 MM</strong></div>
     </div>
   </section>
 
@@ -88,7 +84,7 @@
     <div class="calc">
       <div><label>FONDEO</label><div class="suffix"><input id="ceteFundingInput" inputmode="decimal" value="5.90"><i>%</i></div></div>
       <div class="arrow">→</div>
-      <div class="answer"><span>Préstamo</span><strong id="ceteLoanResult">—</strong></div>
+      <div class="answer"><span>Préstamo</span><strong id="ceteLoanResult">0.00000</strong></div>
     </div>
   </section>
 
@@ -97,7 +93,7 @@
     <div class="calc">
       <div><label>PRÉSTAMO</label><input id="ceteLoanInput" inputmode="decimal" value="0.00000"></div>
       <div class="arrow">→</div>
-      <div class="answer"><span>Fondeo equivalente</span><strong id="ceteFundingResult">—</strong><small id="ceteInverseLevel" style="display:block;margin-top:5px;color:#7f8998;font-size:10px">—</small></div>
+      <div class="answer"><span>Fondeo equivalente</span><strong id="ceteFundingResult">—</strong><small id="ceteInverseLevel" style="display:block;margin-top:5px;color:#7f8998;font-size:10px">Valuación usada: —</small></div>
     </div>
   </section>
 
@@ -127,7 +123,7 @@
     <div class="calc">
       <div><label>FONDEO</label><div class="suffix"><input id="udiFundingInput" inputmode="decimal" value="6.50"><i>%</i></div></div>
       <div class="arrow">→</div>
-      <div class="answer"><span>Préstamo</span><strong id="udiLoanResult">—</strong></div>
+      <div class="answer"><span>Préstamo</span><strong id="udiLoanResult">0.0000</strong></div>
     </div>
   </section>
 
@@ -148,7 +144,7 @@
 
 <p id="error" class="error" hidden></p>
 </main>
-<script src="app-v42.js?fresh=20261201-5"></script>
+<script src="app-v39.js?fresh=20261201-2"></script>
 <script>
 (async()=>{
   try{
@@ -165,4 +161,3 @@
 </script>
 </body>
 </html>
-
