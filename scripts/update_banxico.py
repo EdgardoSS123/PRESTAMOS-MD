@@ -1,4 +1,5 @@
 import json
+from html import unescape
 import re
 import urllib.request
 from datetime import datetime, timezone
@@ -15,7 +16,7 @@ def fetch(url):
     return urllib.request.urlopen(request, timeout=30).read().decode("utf-8", "ignore")
 
 def clean(html):
-    return re.sub(r"\s+", " ", re.sub(r"&nbsp;|<[^>]+>", " ", html))
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", html)))
 
 def load(path):
     file = Path(path)
@@ -42,7 +43,10 @@ def fetch_cetes():
         items[yyyy[2:] + mm + dd] = {"balance":balance, "window":round(balance * 0.04, 1)}
     if not date or len(items) < 5: raise ValueError("Saldo CETES o fecha sin verificar")
     previous = load("banxico.json")
-    if previous.get("sourceDate") != date or previous.get("items") != items:
+    prior_date = previous.get("sourceDate")
+    if prior_date and datetime.strptime(date, "%d/%m/%Y") < datetime.strptime(prior_date, "%d/%m/%Y"):
+        raise ValueError("Banxico devolvió una fecha CETES anterior al último dato verificado")
+    if prior_date != date or previous.get("items") != items:
         store("banxico.json", {"sourceDate":date, "source":CETES_URL, "items":items})
     print(f"CETES: {date}, {len(items)} emisiones")
 
@@ -52,12 +56,12 @@ def fetch_udi():
     if len(daily) < 2 or not all(7 < value < 15 for value in daily.values()):
         raise ValueError("UDI sin datos verificables")
     old = load("udi.json")
+    previous = json.dumps(old, sort_keys=True)
     old_values = old.get("values", {})
     values = {**old_values, **daily}
     old["udiSource"] = UDI_URL
     old["values"] = dict(sorted(values.items(), key=lambda kv: datetime.strptime(kv[0], "%d/%m/%Y")))
-    old["latestUdiDate"] = max(daily.keys(), key=lambda k: datetime.strptime(k, "%d/%m/%Y"))
-    old["checkedAtUtc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    old["latestUdiDate"] = max(values, key=lambda k: datetime.strptime(k, "%d/%m/%Y"))
     # No reemplazar metadatos de UDIBONOS si su consulta falla.
     try:
         data = clean(fetch(UDIBONOS_URL))
@@ -68,7 +72,8 @@ def fetch_udi():
         for match in re.finditer(pattern, data):
             dd, mm, yyyy = match.group(1).split("/")
             meta[yyyy[2:] + mm + dd] = {"maturity":match.group(1), "balance":float(match.group(2).replace(",","")), "daysToMaturity":int(match.group(11)), "coupons":int(match.group(12)), "couponDays":int(match.group(13)), "daysElapsed":int(match.group(14)), "coupon":float(match.group(15))}
-        if day and len(meta) >= 5:
+        previous_day = old.get("sourceDate")
+        if day and len(meta) >= 5 and (not previous_day or datetime.strptime(day, "%d/%m/%Y") >= datetime.strptime(previous_day, "%d/%m/%Y")):
             old["sourceDate"] = day
             old["udibonoSource"] = UDIBONOS_URL
             old["udibonos"] = meta
@@ -76,14 +81,18 @@ def fetch_udi():
             print("Aviso: no se verificaron metadatos de UDIBONOS, se conservan los anteriores")
     except Exception as exc:
         print(f"Aviso: Banxico UDIBONOS no disponible: {exc}")
-    store("udi.json", old)
+    if json.dumps(old, sort_keys=True) != previous:
+        old["checkedAtUtc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        store("udi.json", old)
     print(f"UDI: {len(daily)} observaciones recientes; hasta {old['latestUdiDate']}")
 
-failures = []
-for name, fn in [("CETES", fetch_cetes), ("UDI", fetch_udi)]:
-    try:
-        fn()
-    except Exception as exc:
-        failures.append(f"{name}: {exc}")
-if failures:
-    raise SystemExit(" | ".join(failures))
+if __name__ == "__main__":
+    failures = []
+    for name, fn in [("CETES", fetch_cetes), ("UDI", fetch_udi)]:
+        try:
+            fn()
+        except Exception as exc:
+            failures.append(f"{name}: {exc}")
+    if failures:
+        raise SystemExit(" | ".join(failures))
+
