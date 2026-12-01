@@ -18,7 +18,7 @@
 <body>
 <main class="app">
 <header class="top">
-  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v40</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
+  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v41</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
   <label class="upload">Valuación diaria<input id="valuationFile" type="file" accept=".xlsx,.xls" hidden></label>
 </header>
 
@@ -29,6 +29,8 @@
 </section>
 
 <p id="valuationNotice" class="error" hidden></p>
+<p id="banxicoNotice" class="error" hidden></p>
+<button type="button" id="downloadValuation" class="upload" hidden>Descargar último Excel</button>
 <nav class="tabs">
   <button class="tab active" data-tab="bonos">BONOS</button>
   <button class="tab" data-tab="cetes">CETES</button>
@@ -146,7 +148,7 @@
 
 <p id="error" class="error" hidden></p>
 </main>
-<script src="app-v40.js?fresh=20261201-3"></script>
+<script src="app-v41.js?fresh=20261201-4"></script>
 <script>
 (async()=>{
   try{
@@ -163,3 +165,4 @@
 </script>
 </body>
 </html>
+
