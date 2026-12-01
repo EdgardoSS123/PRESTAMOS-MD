@@ -1,98 +1,86 @@
 {
-  "sourceDate": "",
+  "sourceDate": "30/11/2026",
   "source": "https://www.banxico.org.mx/valores/PresentaDetallePosicionGub.faces?BMXC_instrumento=1&BMXC_lang=es_MX",
   "items": {
-    "261001": {
-      "balance": 138659.1,
-      "window": 5546.4
-    },
-    "261008": {
-      "balance": 22950.4,
-      "window": 918.0
-    },
-    "261015": {
-      "balance": 73223.2,
-      "window": 2928.9
-    },
-    "261022": {
-      "balance": 23313.0,
-      "window": 932.5
-    },
-    "261029": {
-      "balance": 27189.8,
-      "window": 1087.6
-    },
-    "261105": {
-      "balance": 8256.6,
-      "window": 330.3
-    },
-    "261112": {
-      "balance": 58457.3,
-      "window": 2338.3
-    },
-    "261119": {
-      "balance": 7777.1,
-      "window": 311.1
-    },
-    "261126": {
-      "balance": 89815.0,
-      "window": 3592.6
-    },
     "261203": {
-      "balance": 8183.6,
-      "window": 327.3
+      "balance": 24599.9,
+      "window": 984.0
     },
     "261210": {
-      "balance": 61478.9,
-      "window": 2459.2
+      "balance": 79674.5,
+      "window": 3187.0
     },
     "261217": {
-      "balance": 10160.1,
-      "window": 406.4
+      "balance": 25224.7,
+      "window": 1009.0
     },
     "261224": {
-      "balance": 22458.7,
-      "window": 898.3
+      "balance": 38610.3,
+      "window": 1544.4
+    },
+    "261231": {
+      "balance": 10222.1,
+      "window": 408.9
     },
     "270107": {
-      "balance": 81573.2,
-      "window": 3262.9
+      "balance": 96464.5,
+      "window": 3858.6
+    },
+    "270114": {
+      "balance": 16496.8,
+      "window": 659.9
     },
     "270121": {
-      "balance": 189033.7,
-      "window": 7561.3
+      "balance": 206186.5,
+      "window": 8247.5
+    },
+    "270128": {
+      "balance": 17406.9,
+      "window": 696.3
     },
     "270204": {
-      "balance": 102262.8,
-      "window": 4090.5
+      "balance": 105925.0,
+      "window": 4237.0
+    },
+    "270211": {
+      "balance": 17521.4,
+      "window": 700.9
     },
     "270218": {
-      "balance": 47950.2,
-      "window": 1918.0
+      "balance": 64715.2,
+      "window": 2588.6
+    },
+    "270225": {
+      "balance": 15204.5,
+      "window": 608.2
     },
     "270304": {
-      "balance": 88819.5,
-      "window": 3552.8
+      "balance": 70554.5,
+      "window": 2822.2
     },
     "270318": {
-      "balance": 178753.6,
-      "window": 7150.1
+      "balance": 156805.6,
+      "window": 6272.2
     },
     "270401": {
-      "balance": 49144.3,
-      "window": 1965.8
+      "balance": 98932.3,
+      "window": 3957.3
+    },
+    "270415": {
+      "balance": 43884.3,
+      "window": 1755.4
     },
     "270429": {
-      "balance": 49880.4,
-      "window": 1995.2
+      "balance": 99016.4,
+      "window": 3960.7
     },
     "270513": {
-      "balance": 128551.6,
-      "window": 5142.1
+      "balance": 175835.3,
+      "window": 7033.4
     },
     "270527": {
-      "balance": 46428.0,
-      "window": 1857.1
+      "balance": 69874.1,
+      "window": 2795.0
     },
     "270624": {
       "balance": 50844.6,
@@ -115,12 +103,20 @@
       "window": 4160.8
     },
     "270915": {
-      "balance": 25493.9,
-      "window": 1019.8
+      "balance": 51317.2,
+      "window": 2052.7
+    },
+    "271014": {
+      "balance": 52160.8,
+      "window": 2086.4
     },
     "271028": {
       "balance": 120944.6,
       "window": 4837.8
+    },
+    "271111": {
+      "balance": 41505.5,
+      "window": 1660.2
     },
     "271223": {
       "balance": 97148.1,
@@ -139,8 +135,12 @@
       "window": 5053.8
     },
     "280803": {
-      "balance": 89503.6,
-      "window": 3580.1
+      "balance": 116827.6,
+      "window": 4673.1
+    },
+    "280928": {
+      "balance": 101704.2,
+      "window": 4068.2
     }
   }
 }
