@@ -1,5 +1,5 @@
 {
-  "sourceDate": "30/11/2026",
+  "sourceDate": "01/12/2026",
   "source": "https://www.banxico.org.mx/valores/PresentaDetallePosicionGub.faces?BMXC_instrumento=1&BMXC_lang=es_MX",
   "items": {
     "261203": {
@@ -7,8 +7,8 @@
       "window": 984.0
     },
     "261210": {
-      "balance": 79674.5,
-      "window": 3187.0
+      "balance": 78674.5,
+      "window": 3147.0
     },
     "261217": {
       "balance": 25224.7,
@@ -23,16 +23,16 @@
       "window": 408.9
     },
     "270107": {
-      "balance": 96464.5,
-      "window": 3858.6
+      "balance": 80164.5,
+      "window": 3206.6
     },
     "270114": {
       "balance": 16496.8,
       "window": 659.9
     },
     "270121": {
-      "balance": 206186.5,
-      "window": 8247.5
+      "balance": 196833.5,
+      "window": 7873.3
     },
     "270128": {
       "balance": 17406.9,
@@ -59,8 +59,8 @@
       "window": 2822.2
     },
     "270318": {
-      "balance": 156805.6,
-      "window": 6272.2
+      "balance": 147675.6,
+      "window": 5907.0
     },
     "270401": {
       "balance": 98932.3,
@@ -71,20 +71,20 @@
       "window": 1755.4
     },
     "270429": {
-      "balance": 99016.4,
-      "window": 3960.7
+      "balance": 86316.4,
+      "window": 3452.7
     },
     "270513": {
-      "balance": 175835.3,
-      "window": 7033.4
+      "balance": 173035.3,
+      "window": 6921.4
     },
     "270527": {
       "balance": 69874.1,
       "window": 2795.0
     },
     "270624": {
-      "balance": 50844.6,
-      "window": 2033.8
+      "balance": 49894.6,
+      "window": 1995.8
     },
     "270708": {
       "balance": 120626.0,
@@ -103,8 +103,8 @@
       "window": 4160.8
     },
     "270915": {
-      "balance": 51317.2,
-      "window": 2052.7
+      "balance": 69431.3,
+      "window": 2777.3
     },
     "271014": {
       "balance": 52160.8,
@@ -123,8 +123,8 @@
       "window": 3885.9
     },
     "280217": {
-      "balance": 93267.1,
-      "window": 3730.7
+      "balance": 111926.0,
+      "window": 4477.0
     },
     "280412": {
       "balance": 176263.3,
@@ -139,8 +139,8 @@
       "window": 4673.1
     },
     "280928": {
-      "balance": 101704.2,
-      "window": 4068.2
+      "balance": 135933.9,
+      "window": 5437.4
     }
   }
 }
