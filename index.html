@@ -18,7 +18,7 @@
 <body>
 <main class="app">
 <header class="top">
-  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v45</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
+  <div><div class="eyebrow">MERCADO DE DINERO</div><h1>Préstamos MD <span style="font-size:.42em;color:#7f8998;font-weight:700;vertical-align:middle">v46</span></h1><div class="sub">Bonos + CETES + UDIBONOS</div></div>
   <label class="upload">Valuación diaria<input id="valuationFile" type="file" accept=".xlsx,.xls" hidden></label>
 </header>
 
@@ -120,6 +120,7 @@
 
   <section class="panel">
     <div class="sectionTitle">PRÉSTAMO POR FONDEO</div>
+    <div style="margin:8px 0 14px"><label for="udiFundingBase">BASE DE FONDEO · AMBOS CÁLCULOS</label><select id="udiFundingBase" style="width:100%;margin-top:5px"><option value="360">360 días</option><option value="365" selected>365 días</option></select></div>
     <div class="calc">
       <div><label>FONDEO</label><div class="suffix"><input id="udiFundingInput" inputmode="decimal" value="6.50"><i>%</i></div></div>
       <div class="arrow">→</div>
@@ -144,7 +145,7 @@
 
 <p id="error" class="error" hidden></p>
 </main>
-<script src="app-v45.js?fresh=20261202-udi365"></script>
+<script src="app-v46.js?fresh=20261202-udibase"></script>
 <script>
 (async()=>{
   try{
