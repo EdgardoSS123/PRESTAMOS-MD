@@ -1,5 +1,5 @@
 {
-  "sourceDate": "18/12/2026",
+  "sourceDate": "23/12/2026",
   "udiSource": "https://www.banxico.org.mx/tipcamb/llenarInflacionAction.do?idioma=sp&usarCache=false",
   "udibonoSource": "https://www.banxico.org.mx/valores/PresentaDetallePosicionGub.faces?BMXC_instrumento=5&BMXC_lang=es_MX",
   "values": {
@@ -95,10 +95,10 @@
     "23/12/2026": 8.987739,
     "24/12/2026": 8.988273,
     "25/12/2026": 8.988807,
-    "26/12/2026": 8.994510,
+    "26/12/2026": 8.99451,
     "27/12/2026": 9.000216,
     "28/12/2026": 9.005926,
-    "29/12/2026": 9.011640,
+    "29/12/2026": 9.01164,
     "30/12/2026": 9.017358,
     "31/12/2026": 9.023079,
     "01/01/2027": 9.028803,
@@ -116,121 +116,121 @@
     "281130": {
       "maturity": "30/11/2028",
       "balance": 37603.6,
-      "daysToMaturity": 713,
+      "daysToMaturity": 708,
       "coupons": 4,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.0
     },
     "290830": {
       "maturity": "30/08/2029",
       "balance": 43406.9,
-      "daysToMaturity": 986,
+      "daysToMaturity": 981,
       "coupons": 6,
       "couponDays": 182,
-      "daysElapsed": 106,
+      "daysElapsed": 111,
       "coupon": 4.0
     },
     "311127": {
       "maturity": "27/11/2031",
       "balance": 61154.0,
-      "daysToMaturity": 1805,
+      "daysToMaturity": 1800,
       "coupons": 10,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 2.75
     },
     "340824": {
       "maturity": "24/08/2034",
       "balance": 46150.3,
-      "daysToMaturity": 2806,
+      "daysToMaturity": 2801,
       "coupons": 16,
       "couponDays": 182,
-      "daysElapsed": 106,
+      "daysElapsed": 111,
       "coupon": 4.0
     },
     "351122": {
       "maturity": "22/11/2035",
       "balance": 53803.7,
-      "daysToMaturity": 3261,
+      "daysToMaturity": 3256,
       "coupons": 18,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.5
     },
     "370423": {
       "maturity": "23/04/2037",
       "balance": 12008.5,
-      "daysToMaturity": 3779,
+      "daysToMaturity": 3774,
       "coupons": 21,
       "couponDays": 182,
-      "daysElapsed": 43,
+      "daysElapsed": 48,
       "coupon": 4.0
     },
     "401115": {
       "maturity": "15/11/2040",
       "balance": 44785.0,
-      "daysToMaturity": 5081,
+      "daysToMaturity": 5076,
       "coupons": 28,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.0
     },
     "431112": {
       "maturity": "12/11/2043",
       "balance": 47282.3,
-      "daysToMaturity": 6173,
+      "daysToMaturity": 6168,
       "coupons": 34,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 3.25
     },
     "461108": {
       "maturity": "08/11/2046",
       "balance": 48203.1,
-      "daysToMaturity": 7265,
+      "daysToMaturity": 7260,
       "coupons": 40,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.0
     },
     "470801": {
       "maturity": "01/08/2047",
       "balance": 10569.1,
-      "daysToMaturity": 7531,
+      "daysToMaturity": 7526,
       "coupons": 42,
       "couponDays": 182,
-      "daysElapsed": 113,
+      "daysElapsed": 118,
       "coupon": 4.0
     },
     "501103": {
       "maturity": "03/11/2050",
       "balance": 62523.5,
-      "daysToMaturity": 8721,
+      "daysToMaturity": 8716,
       "coupons": 48,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.0
     },
     "541029": {
       "maturity": "29/10/2054",
       "balance": 37933.7,
-      "daysToMaturity": 10177,
+      "daysToMaturity": 10172,
       "coupons": 56,
       "couponDays": 182,
-      "daysElapsed": 15,
+      "daysElapsed": 20,
       "coupon": 4.0
     },
     "571011": {
       "maturity": "11/10/2057",
       "balance": 26544.3,
-      "daysToMaturity": 11255,
+      "daysToMaturity": 11250,
       "coupons": 62,
       "couponDays": 182,
-      "daysElapsed": 29,
+      "daysElapsed": 34,
       "coupon": 4.0
     }
   },
   "latestUdiDate": "10/01/2027",
-  "checkedAtUtc": "2026-12-24T13:06:26.522Z"
+  "checkedAtUtc": "2026-12-24T14:49:43+00:00"
 }
