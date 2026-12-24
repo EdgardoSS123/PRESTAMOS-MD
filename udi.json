@@ -95,10 +95,10 @@
     "23/12/2026": 8.987739,
     "24/12/2026": 8.988273,
     "25/12/2026": 8.988807,
-    "26/12/2026": 8.99451,
+    "26/12/2026": 8.994510,
     "27/12/2026": 9.000216,
     "28/12/2026": 9.005926,
-    "29/12/2026": 9.01164,
+    "29/12/2026": 9.011640,
     "30/12/2026": 9.017358,
     "31/12/2026": 9.023079,
     "01/01/2027": 9.028803,
@@ -120,7 +120,7 @@
       "coupons": 4,
       "couponDays": 182,
       "daysElapsed": 15,
-      "coupon": 4
+      "coupon": 4.0
     },
     "290830": {
       "maturity": "30/08/2029",
@@ -129,11 +129,11 @@
       "coupons": 6,
       "couponDays": 182,
       "daysElapsed": 106,
-      "coupon": 4
+      "coupon": 4.0
     },
     "311127": {
       "maturity": "27/11/2031",
-      "balance": 61154,
+      "balance": 61154.0,
       "daysToMaturity": 1805,
       "coupons": 10,
       "couponDays": 182,
@@ -147,7 +147,7 @@
       "coupons": 16,
       "couponDays": 182,
       "daysElapsed": 106,
-      "coupon": 4
+      "coupon": 4.0
     },
     "351122": {
       "maturity": "22/11/2035",
@@ -165,16 +165,16 @@
       "coupons": 21,
       "couponDays": 182,
       "daysElapsed": 43,
-      "coupon": 4
+      "coupon": 4.0
     },
     "401115": {
       "maturity": "15/11/2040",
-      "balance": 44785,
+      "balance": 44785.0,
       "daysToMaturity": 5081,
       "coupons": 28,
       "couponDays": 182,
       "daysElapsed": 15,
-      "coupon": 4
+      "coupon": 4.0
     },
     "431112": {
       "maturity": "12/11/2043",
@@ -192,7 +192,7 @@
       "coupons": 40,
       "couponDays": 182,
       "daysElapsed": 15,
-      "coupon": 4
+      "coupon": 4.0
     },
     "470801": {
       "maturity": "01/08/2047",
@@ -201,7 +201,7 @@
       "coupons": 42,
       "couponDays": 182,
       "daysElapsed": 113,
-      "coupon": 4
+      "coupon": 4.0
     },
     "501103": {
       "maturity": "03/11/2050",
@@ -210,7 +210,7 @@
       "coupons": 48,
       "couponDays": 182,
       "daysElapsed": 15,
-      "coupon": 4
+      "coupon": 4.0
     },
     "541029": {
       "maturity": "29/10/2054",
@@ -219,7 +219,7 @@
       "coupons": 56,
       "couponDays": 182,
       "daysElapsed": 15,
-      "coupon": 4
+      "coupon": 4.0
     },
     "571011": {
       "maturity": "11/10/2057",
@@ -228,7 +228,7 @@
       "coupons": 62,
       "couponDays": 182,
       "daysElapsed": 29,
-      "coupon": 4
+      "coupon": 4.0
     }
   },
   "latestUdiDate": "10/01/2027",
