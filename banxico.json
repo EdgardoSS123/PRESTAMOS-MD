@@ -1,11 +1,7 @@
 {
-  "sourceDate": "23/12/2026",
+  "sourceDate": "28/12/2026",
   "source": "https://www.banxico.org.mx/valores/PresentaDetallePosicionGub.faces?BMXC_instrumento=1&BMXC_lang=es_MX",
   "items": {
-    "261224": {
-      "balance": 38610.3,
-      "window": 1544.4
-    },
     "261231": {
       "balance": 25209.8,
       "window": 1008.4
@@ -19,8 +15,8 @@
       "window": 1276.1
     },
     "270121": {
-      "balance": 196833.5,
-      "window": 7873.3
+      "balance": 213058.7,
+      "window": 8522.3
     },
     "270128": {
       "balance": 17406.9,
@@ -54,6 +50,10 @@
       "balance": 157013.3,
       "window": 6280.5
     },
+    "270324": {
+      "balance": 13407.0,
+      "window": 536.3
+    },
     "270401": {
       "balance": 98932.3,
       "window": 3957.3
@@ -79,8 +79,8 @@
       "window": 1760.4
     },
     "270624": {
-      "balance": 49894.6,
-      "window": 1995.8
+      "balance": 68425.6,
+      "window": 2737.0
     },
     "270708": {
       "balance": 120626.0,
@@ -115,8 +115,8 @@
       "window": 1660.2
     },
     "271209": {
-      "balance": 25394.1,
-      "window": 1015.8
+      "balance": 48165.9,
+      "window": 1926.6
     },
     "271223": {
       "balance": 97148.1,
